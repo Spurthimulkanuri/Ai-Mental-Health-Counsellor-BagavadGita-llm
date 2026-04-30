@@ -1,4 +1,4 @@
-# 🧠 AI Mental Health Counsellor (Gita + LLM)
+# 🧠 AI Mental Health Counsellor (BagavadGita + LLM)
 
 ## 📌 Overview
 
